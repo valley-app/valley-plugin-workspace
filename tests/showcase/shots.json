@@ -1,0 +1,101 @@
+{
+  "realm": "preview",
+  "viewport": {
+    "width": 1600,
+    "height": 1000,
+    "deviceScaleFactor": 1
+  },
+  "themes": [
+    "dark",
+    "light"
+  ],
+  "shots": [
+    {
+      "name": "layouts",
+      "alt": "A saved layout restored: a journey board, a task table and meeting notes side by side, with the list of saved layouts in groups",
+      "steps": [
+        "key:Escape",
+        "side:workspace",
+        "close:left",
+        "peval:workspace|(async()=>{const i=document.querySelector('input[placeholder=\"Name this layout…\"]');const s=Object.getOwnPropertyDescriptor(HTMLInputElement.prototype,'value').set;s.call(i,'');i.dispatchEvent(new Event('input',{bubbles:true}));i.blur();for(let k=0;k<3;k++){const b=document.querySelector('button[data-scope][aria-pressed=true]');if(!b)break;b.click();await new Promise(r=>setTimeout(r,250))}return true})()|left_sidebar",
+        "click:workspace|.combo-field||left_sidebar",
+        "hclick:.ctx-menu-copy|No group",
+        "wait:400",
+        "click:workspace|[data-layout-name=\"Harbor release\"]||left_sidebar",
+        "wait:5000",
+        "click:canvas|button[aria-label=\"Zoom to fit\"]||file",
+        "wait:1500",
+        "click:workspace|.panel-title||left_sidebar",
+        "wait:1500"
+      ]
+    },
+    {
+      "name": "save",
+      "alt": "Saving the current layout with a name, a group and the right sidebar and footer included",
+      "steps": [
+        "key:Escape",
+        "side:workspace",
+        "close:left",
+        "peval:workspace|(async()=>{const i=document.querySelector('input[placeholder=\"Name this layout…\"]');const s=Object.getOwnPropertyDescriptor(HTMLInputElement.prototype,'value').set;s.call(i,'');i.dispatchEvent(new Event('input',{bubbles:true}));i.blur();for(let k=0;k<3;k++){const b=document.querySelector('button[data-scope][aria-pressed=true]');if(!b)break;b.click();await new Promise(r=>setTimeout(r,250))}return true})()|left_sidebar",
+        "click:workspace|.combo-field||left_sidebar",
+        "hclick:.ctx-menu-copy|No group",
+        "wait:400",
+        "click:workspace|[data-layout-name=\"Weekly planning\"]||left_sidebar",
+        "wait:5000",
+        "peval:workspace|(async()=>{const i=document.querySelector('input[placeholder=\"Name this layout…\"]');const s=Object.getOwnPropertyDescriptor(HTMLInputElement.prototype,'value').set;s.call(i,'Monday planning');i.dispatchEvent(new Event('input',{bubbles:true}));i.blur();for(let k=0;k<3;k++){const b=document.querySelector('button[data-scope][aria-pressed=true]');if(!b)break;b.click();await new Promise(r=>setTimeout(r,250))}return true})()|left_sidebar",
+        "click:workspace|.combo-field||left_sidebar",
+        "hclick:.ctx-menu-copy|Studio",
+        "click:workspace|button[data-scope=rightSidebar]||left_sidebar",
+        "click:workspace|button[data-scope=footer]||left_sidebar",
+        "click:workspace|.panel-title||left_sidebar",
+        "wait:1500"
+      ]
+    },
+    {
+      "name": "manager",
+      "alt": "The layout manager: saved layouts by group with their age, panes, tabs and included parts",
+      "steps": [
+        "key:Escape",
+        "side:workspace",
+        "close:left",
+        "peval:workspace|(async()=>{const i=document.querySelector('input[placeholder=\"Name this layout…\"]');const s=Object.getOwnPropertyDescriptor(HTMLInputElement.prototype,'value').set;s.call(i,'');i.dispatchEvent(new Event('input',{bubbles:true}));i.blur();for(let k=0;k<3;k++){const b=document.querySelector('button[data-scope][aria-pressed=true]');if(!b)break;b.click();await new Promise(r=>setTimeout(r,250))}return true})()|left_sidebar",
+        "click:workspace|.combo-field||left_sidebar",
+        "hclick:.ctx-menu-copy|No group",
+        "wait:400",
+        "click:workspace|[data-layout-name=\"Harbor release\"]||left_sidebar",
+        "wait:5000",
+        "click:canvas|button[aria-label=\"Zoom to fit\"]||file",
+        "wait:1500",
+        "click:workspace|.panel-title||left_sidebar",
+        "wait:1500",
+        "cmd:workspace:manage",
+        "wait:1500",
+        "key:a",
+        "wait:300",
+        "key:Backspace",
+        "wait:600"
+      ]
+    },
+    {
+      "name": "menu",
+      "alt": "A layout's menu with the parts it includes: right sidebar, Icon Rail and footer",
+      "steps": [
+        "key:Escape",
+        "side:workspace",
+        "close:left",
+        "peval:workspace|(async()=>{const i=document.querySelector('input[placeholder=\"Name this layout…\"]');const s=Object.getOwnPropertyDescriptor(HTMLInputElement.prototype,'value').set;s.call(i,'');i.dispatchEvent(new Event('input',{bubbles:true}));i.blur();for(let k=0;k<3;k++){const b=document.querySelector('button[data-scope][aria-pressed=true]');if(!b)break;b.click();await new Promise(r=>setTimeout(r,250))}return true})()|left_sidebar",
+        "click:workspace|.combo-field||left_sidebar",
+        "hclick:.ctx-menu-copy|No group",
+        "wait:400",
+        "click:workspace|[data-layout-name=\"Linden identity\"]||left_sidebar",
+        "wait:5000",
+        "click:workspace|.panel-title||left_sidebar",
+        "wait:1500",
+        "click:workspace|button|More actions for Linden identity|left_sidebar",
+        "wait:600",
+        "hclick:.ctx-menu-copy|Includes",
+        "wait:1000"
+      ]
+    }
+  ]
+}
