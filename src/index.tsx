@@ -812,7 +812,7 @@ export function register(api: ValleyPluginApi): () => void {
                 padding: '3px 10px',
                 borderRadius: '6px',
                 cursor: name.trim() ? 'pointer' : 'default',
-                color: name.trim() ? 'var(--accent-contrast)' : 'var(--text-secondary)',
+                color: name.trim() ? 'var(--accent-button-text, #fff)' : 'var(--text-secondary)',
                 background: name.trim() ? 'var(--accent-color)' : 'transparent',
                 border: '1px solid ' + (name.trim() ? 'var(--accent-color)' : 'var(--border-light)'),
                 opacity: name.trim() ? 1 : 0.7

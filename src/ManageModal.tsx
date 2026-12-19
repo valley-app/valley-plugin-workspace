@@ -226,7 +226,7 @@ export const ManageModal = ({
           border: `1px solid ${canSave ? 'var(--accent-color)' : 'var(--border-light)'}`,
           borderRadius: '6px',
           background: canSave ? 'var(--accent-color)' : 'transparent',
-          color: canSave ? 'var(--accent-contrast)' : 'var(--text-secondary)',
+          color: canSave ? 'var(--accent-button-text, #fff)' : 'var(--text-secondary)',
           fontFamily: SANS,
           fontSize: 'var(--small-font-size)',
           fontWeight: 600,
