@@ -1,5 +1,7 @@
 # Workspace
 
+## Your window, saved for every task
+
 Save how your window is set up for a task and bring it back in one click: panes, tabs and sidebars, from the Workspace panel, the footer or the layout manager.
 
 ![A saved layout restored: a journey board, a task table and meeting notes side by side, with the list of saved layouts in groups](gallery/dark/layouts.png)
